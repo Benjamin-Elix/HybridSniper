@@ -24,6 +24,23 @@ function GetToHitModifiers(XComGameState_Effect EffectState, XComGameState_Unit 
 	ShotModifiers.AddItem(Info);
 }
 
+// A crit with the rifle does BASEDAMAGE Crit plus a random 0..CRIT_EXTRA_MAX on top (4 + 0..4 = 4-8 by default).
+// Only rolled when the damage is actually applied, so the shot preview stays stable.
+function int GetAttackingDamageModifier(XComGameState_Effect EffectState, XComGameState_Unit Attacker, Damageable TargetDamageable, XComGameState_Ability AbilityState, const out EffectAppliedData AppliedData, const int CurrentDamage, optional XComGameState NewGameState)
+{
+	local XComGameState_Item Weapon;
+
+	if (NewGameState == none || AbilityState == none || AppliedData.AbilityResultContext.HitResult != eHit_Crit)
+		return 0;
+	if (class'X2Item_HybridSniper'.default.CRIT_EXTRA_MAX <= 0)
+		return 0;
+	Weapon = AbilityState.GetSourceWeapon();
+	if (Weapon == none || Weapon.GetMyTemplateName() != 'HybridSniper')
+		return 0;
+
+	return `SYNC_RAND(class'X2Item_HybridSniper'.default.CRIT_EXTRA_MAX + 1);
+}
+
 defaultproperties
 {
 	DuplicateResponse = eDupe_Ignore

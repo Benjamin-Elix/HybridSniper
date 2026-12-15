@@ -4,6 +4,7 @@ class X2Item_HybridSniper extends X2Item config(HybridSniper);
 var config WeaponDamageValue BASEDAMAGE;
 var config int AIM;
 var config int CRITCHANCE;
+var config int CRIT_EXTRA_MAX;   // extra random crit damage, 0..this, on top of BASEDAMAGE Crit
 var config int ICLIPSIZE;
 var config int ISOUNDRANGE;
 var config int IENVIRONMENTDAMAGE;
