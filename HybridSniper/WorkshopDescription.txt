@@ -1,0 +1,61 @@
+[h1]Hybrid Sniper[/h1]
+A one-of-a-kind coil rifle for your Sharpshooter, built from scratch for War of the Chosen. It has its own model, its own sounds, three abilities of its own and a covert action to recover it.
+
+Every attachment is custom too. Scopes, magazines, stocks, grips, triggers, muzzle devices and laser sights all have their own models made for this rifle, with a different look for the Basic, Advanced and Superior version, and each one shows on the weapon when you fit it.
+
+[h2]The story[/h2]
+Twenty years ago, Dr. Aleksander Veil built a rifle ADVENT could not copy. Before they executed him and burned his notes, he hid it inside an ordinary ADVENT supply crate and fitted the crate with a secret GPS beacon. XCOM has finally picked up the signal.
+
+It is huge. Some of the crew refuse to call it a rifle at all: to them it is closer to a cannon. It is brutally heavy, built by a man who never had to carry it across a battlefield, and the recoil hits hard enough to bruise a shoulder through armor. Only the very best sharpshooters can handle it.
+
+[h2]How you get it[/h2]
+[list]
+[*]Research [b]Magnetic Weapons[/b]. A new covert action, [b]Veil's Last Signal[/b], appears in the Resistance Ring.
+[*]Send up to three soldiers. The risk is a [b]guaranteed ambush[/b]: ADVENT is watching the crate.
+[*]The ambush is a train mission with those soldiers. Hack the ADVENT crate, take the rifle and get out. No turn timer, no reinforcements, and a light enemy force.
+[*]There is only one rifle. If the mission fails, the covert action comes back later.
+[/list]
+
+[h2]The rifle[/h2]
+[list]
+[*]Sniper rifle, 9-12 damage, shreds 3 armor, cannot crit
+[*]3 rounds in the magazine, 2 upgrade slots
+[*]Loud, and destroys cover around the impact
+[*]Counts as a sniper rifle, so sniper rifle breakthroughs apply to it
+[/list]
+
+[h2]Abilities[/h2]
+[list]
+[*][b]Charged Shot[/b] - the coils charge from the chamber to the muzzle, then fire.
+[*][b]Overcharge[/b] - aimed at a point like a grenade, stopped by walls. 5-8 damage to everyone in the blast. Costs 3 rounds, 2 uses per mission, 4 turn cooldown.
+[*][b]Rail Lance[/b] - a round that tears straight through everything in a line across the map, including your own soldiers. Costs 3 rounds, 3 turn cooldown.
+[/list]
+
+[h2]Hard to master[/h2]
+[list]
+[*][b]Heavy[/b]: -2 Mobility and -30 Aim while carrying it
+[*][b]Recoil[/b]: a shooter with less than 100 base Aim takes 2 damage from every shot. A shot that would kill the shooter knocks them unconscious instead.
+[/list]
+
+[h2]Made from scratch[/h2]
+Everything in this mod is custom. The rifle is modelled from the ground up, and so is every attachment: scopes, magazines, stocks, grips, triggers, muzzle devices and laser sights each have their own model, with a different look for the Basic, Advanced and Superior version. The sounds, ability icons, inventory images and the covert action are all made for this mod.
+
+[h2]Look and sound[/h2]
+[list]
+[*]Custom model with visible weapon upgrades and tintable colours
+[*]Coils that heat from dark red to white before the shot, glow on overwatch and vent steam afterwards
+[*]Custom charge and firing sounds, timed to the shot
+[*]Custom ability icons and inventory images
+[/list]
+
+[h2]Settings[/h2]
+Damage, aim penalty, cooldowns, ammo costs, the research that unlocks the covert action and the ambush difficulty can all be changed in [b]Config/XComHybridSniper.ini[/b].
+
+[h2]Requirements[/h2]
+XCOM 2: War of the Chosen.
+
+[h2]Known issues[/h2]
+[list]
+[*]The game shows no reward screen after an ambush mission. The mod shows its own "item received" message when the soldiers are back on the Avenger.
+[*]Charge sound timing on overwatch and Kill Zone shots adjusts itself during play and can be slightly off on the first shot.
+[/list]

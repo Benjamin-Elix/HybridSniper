@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Default" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Name>HybridSniper</Name>
+    <Guid>41c2e3c6-85c7-471e-9257-f04622dbf6d7</Guid>
+    <SchemaVersion>2.0</SchemaVersion>
+    <AssemblyName>HybridSniper</AssemblyName>
+    <RootNamespace>HybridSniper</RootNamespace>
+    <ProjectGuid>{78A8B825-E0B8-495A-BDCF-7E435CB9EAA1}</ProjectGuid>
+    <SteamPublishID>3855907177</SteamPublishID>
+    <Title>[WOTC] Hybrid Sniper Rifle</Title>
+    <Description>A coil-driven sniper rifle with its own model for every upgrade grade.
+
+
+
+
+tags= War Of The Chosen, Weapon</Description>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Default' ">
+    <OutputPath>bin\Default\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="ReadMe.txt" />
+    <Content Include="Config\XComHybridSniper.ini" />
+    <Content Include="Config\XComEngine.ini" />
+    <Content Include="Config\XComEditor.ini" />
+    <Content Include="Config\XComGame.ini" />
+    <Content Include="Localization\HybridSniper.int" />
+    <Content Include="Src\HybridSniper\Classes\HybridSniper_Effect_LaserCrit.uc" />
+    <Content Include="Src\HybridSniper\Classes\X2Item_HybridSniper.uc" />
+    <Content Include="Src\HybridSniper\Classes\X2DownloadableContentInfo_HybridSniper.uc" />
+    <Content Include="Src\HybridSniper\Classes\HybridSniper_HeatController.uc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Config" />
+    <Folder Include="Content" />
+    <Folder Include="Localization" />
+    <Folder Include="Src" />
+    <Folder Include="Src\HybridSniper" />
+    <Folder Include="Src\HybridSniper\Classes" />
+  </ItemGroup>
+  <PropertyGroup>
+    <SolutionRoot>$(MSBuildProjectDirectory)\..\</SolutionRoot>
+    <ScriptsDir>$(SolutionRoot).scripts\</ScriptsDir>
+    <BuildCommonRoot>$(ScriptsDir)X2ModBuildCommon\</BuildCommonRoot>
+  </PropertyGroup>
+  <Import Project="$(BuildCommonRoot)XCOM2.targets" />
+</Project>

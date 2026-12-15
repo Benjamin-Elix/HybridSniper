@@ -1,0 +1,7 @@
+# Local working files, not part of the mod
+Backup/
+BuildCache/
+SniperExports/
+*.log
+build_log.txt
+render_log.txt
